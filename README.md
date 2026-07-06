@@ -82,6 +82,8 @@ Goal: drive Claude Code like the people who built it. Everything here transfers 
 | [Parallel agents with git worktrees](https://www.aibuilderclub.com/blog/claude-code-worktree-parallel-agents?utm_source=github&utm_campaign=agent-roadmap) | Run many agents on one repo without collisions |
 | [Agent teams](https://www.aibuilderclub.com/blog/claude-code-agent-teams-guide?utm_source=github&utm_campaign=agent-roadmap) | Coordinated multi-agent work |
 
+🔒 Go deeper: **[Claude Code 101](https://www.aibuilderclub.com/courses/claude-code-course?utm_source=github&utm_campaign=agent-roadmap)** - 3 guided labs (a live website, a full-stack app with payments, a business automation) plus the full 2026 workflow: CLAUDE.md, skills, hooks, subagents, and the parallelism surfaces, on a real codebase.
+
 ## Stage 3 — Context engineering
 
 Goal: control what the model sees. Context is the highest-leverage variable in agent quality.
@@ -119,6 +121,8 @@ Goal: make any codebase a place where agents can run, test, verify, and ship saf
 
 Hands-on: the [`setup-codebase-harness`](https://github.com/AI-Builder-Club/skills) skill applies this stage to your repo in one command.
 
+🔒 Go deeper: **[Harness 101: Engineering the Loop Around the Model](https://www.aibuilderclub.com/courses/harness-101?utm_source=github&utm_campaign=agent-roadmap)** - 25 lessons on the loop, tools, context, and memory that turn a rented model into a working agent, with a Build It track that assembles one runnable agent in Python.
+
 ## Stage 6 — Loop engineering
 
 Goal: stop prompting task-by-task. Design loops that wake up, do work, verify it, and log what they learned.
@@ -131,6 +135,8 @@ Goal: stop prompting task-by-task. Design loops that wake up, do work, verify it
 | [Plan, default, auto: agent modes](https://www.aibuilderclub.com/blog/agent-modes-plan-default-auto?utm_source=github&utm_campaign=agent-roadmap) | Matching autonomy to risk |
 
 Hands-on: the [`new-loop`](https://github.com/AI-Builder-Club/skills) skill scaffolds a compounding loop with shared file-based memory.
+
+🔒 Go deeper: **[Loop Engineering: Ship While You're Away](https://www.aibuilderclub.com/courses/loop-engineering?utm_source=github&utm_campaign=agent-roadmap)** - 25 lessons that build an unattended loop layer by layer: feedback gates, a sandbox, the Ralph loop, an issue-backlog that doubles as memory, HITL/AFK routing, and a scheduled Daily Shipper capstone.
 
 ## Stage 7 — Production: evals, reliability, cost
 
